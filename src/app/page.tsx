@@ -99,7 +99,6 @@ export default function Home() {
                 variant="secondary"
                 size="m"
                 weight="default"
-                arrowIcon
               >
                 <Row gap="8" vertical="center" paddingRight="4">
                   {about.label}
@@ -114,7 +113,6 @@ export default function Home() {
                 variant="secondary"
                 size="m"
                 weight="default"
-                arrowIcon
               >
                 <Row gap="8" vertical="center" paddingRight="4">
                   {work.label}
@@ -129,7 +127,6 @@ export default function Home() {
                 variant="secondary"
                 size="m"
                 weight="default"
-                arrowIcon
               >
                 <Row gap="8" vertical="center" paddingRight="4">
                   {playfolio.label}

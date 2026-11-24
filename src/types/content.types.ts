@@ -152,6 +152,20 @@ export interface About extends BasePageConfig {
       content: React.ReactNode;
     }>;
   };
+  /** Transferable value accordion section */
+  value: {
+    /** Whether to display the value section */
+    display: boolean;
+    /** Prompt displayed above the accordion */
+    prompt: string;
+    /** Accordion items for the story section */
+    items: Array<{
+      /** Accordion item title */
+      title: string;
+      /** Accordion item content */
+      content: React.ReactNode;
+    }>;
+  };
   /** Work experience section */
   work: {
     /** Whether to display work experience */

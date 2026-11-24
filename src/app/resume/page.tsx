@@ -208,6 +208,18 @@ export default function About() {
             </Column>
           )}
 
+          {about.value.display && (
+            <Column fillWidth gap="l" marginBottom="xl">
+              <Text variant="heading-strong-m">{about.value.prompt}</Text>
+              {about.value.items.map((item) => (
+                <Column key={item.title} fillWidth gap="4">
+                  <Text variant="heading-strong-m">{item.title}</Text>
+                  {item.content}
+                </Column>
+              ))}
+            </Column>
+          )}
+
           {about.jobStory.display && (
             <Column fillWidth gap="m" marginBottom="xl">
               <Text variant="heading-strong-m">{about.jobStory.prompt}</Text>

@@ -5,7 +5,7 @@ const person: Person = {
   firstName: "Alex",
   lastName: "Mikes",
   name: `Alex Mikes`,
-  role: "Mechanical & Product Design Engineer",
+  role: "Product Development & Technical Program Professional",
   avatar: "/images/mej2.webp",
   email: "AlexMikes@gmail.com",
   location: "America/New_York", // Expecting the IANA time zone identifier, e.g., 'Europe/Vienna'
@@ -62,8 +62,9 @@ const home: Home = {
   path: "/",
   image: "/images/mej2.webp",
   label: "Home",
-  title: `${person.name}'s Portfolio`,
-  description: `Portfolio website showcasing my work as a ${person.role}`,
+  title: `${person.name} | Product Development & Technical Program Management`,
+  description:
+    "Product development, technical program management, and engineering experience spanning physical products, manufacturing, and complex technical systems.",
   headline: <>Alex Mikes</>,
   featured: {
     display: false,
@@ -80,8 +81,9 @@ const home: Home = {
   },
   subline: (
     <>
-      I'm a mechanical / product design engineer who takes physical products from concept through
-      production launch. Take a look at my work, and what I get up to outside of it.
+      I bring physical products and technical systems from early requirements to real-world
+      delivery—connecting engineering, suppliers, testing, operations, and the people needed to
+      move complex work forward.
     </>
   ),
 };
@@ -91,7 +93,8 @@ const about: About = {
   label: "Resume",
   // avatar: "/images/mej2.webp",
   title: `Resume – ${person.name}`,
-  description: `Meet ${person.name}, ${person.role}`,
+  description:
+    "Product development and technical program experience across engineering, manufacturing, suppliers, testing, operations, and technical systems delivery.",
   tableOfContent: {
     display: false,
     subItems: true,
@@ -107,10 +110,27 @@ const about: About = {
     display: true,
     title: "Introduction",
     description: (
-      <>
-        I'm a mechanical and product design engineer with a background in consumer product
-        development, DfM/DfA, FEA, and manufacturing.
-      </>
+      <Column gap="m">
+        <Text variant="body-default-l">
+          I am a product-development and technical-program professional with project experience
+          dating back to 2012. I bring physical products and technical systems from early
+          requirements to real-world delivery, combining mechanical engineering, supplier
+          coordination, testing, operations, and clear communication across teams.
+        </Text>
+        <Text variant="body-default-l">
+          My background spans consumer hardgoods, manufacturing, forensic engineering, robotics
+          and research, higher education, healthcare, and technical media systems. That breadth is
+          the source of a practical, systems-oriented approach: I understand the engineering
+          details, the people and processes needed to move work forward, and the operational
+          realities that determine whether a product or system succeeds after launch.
+        </Text>
+        <Text variant="body-default-l">
+          At StoreYour, I led development for consumer products generating an average of $14M+ in
+          annual revenue, independently launching 60+ products and 200+ SKUs from customer needs
+          and feasibility through design, validation, suppliers, production, quality, logistics,
+          e-commerce, and lifecycle improvement.
+        </Text>
+      </Column>
     ),
   },
   jobStory: {
@@ -149,7 +169,7 @@ const about: About = {
             </Text>
             <Text variant="body-default-m" onBackground="neutral-weak">
               I finished my Master's in June 2020, just as the pandemic hit, and landed my dream job
-              as a product design engineer at Spire Collective (StoreYourBoard) in Charlottesville,
+              as a product design engineer at StoreYour in Charlottesville,
               VA. Over six years there, I largely owned new product development end to end, built
               out the company's design process, and helped the team navigate constant organizational
               change. The company ultimately couldn't recover from a prolonged sales downturn, and I
@@ -188,274 +208,260 @@ const about: About = {
               {`My career as a mechanical engineer started before I finished school, with both an internship and a consulting position. In the summer after my second year, I got an internship at the Weyerhaeuser lumber mill nearby. It was only 4 months long, but it was a valuable introduction to real-world engineering problem solving. They gave me the flexibility to pursue what I thought was interesting, and the room to actually make an impact. I was intimidated collaborating with millwrights and electricians who had worked there for 30 years, but they welcomed my ideas and implemented some of the changes I suggested. I learned a lot about the lumber industry, factory safety, tree farms, industrial processes and machinery, real-world problem solving, and interpersonal dynamics. After that internship, I started working as a consultant at Hayes and Associates, where I stayed for the following 3 years during school. I designed and fabricated custom test fixtures and ran laboratory and field testing to evaluate material properties and failure mechanisms in support of their biomechanics forensic expert testimony. I worked on a range of cases, each with its own challenges and questions to answer. It was rewarding to see engineering principles applied to real-world scenarios, a world away from the theoretical calculations that made up my coursework at the same time.`}
             </Text>
             <Text variant="body-default-m" onBackground="neutral-weak">
-              {`I finished graduate school in June of 2020, right as the world was reeling from the COVID-19 pandemic. It was an unsteady time, and I was fortunate to land my dream job as a product design engineer for Spire Collective (StoreYourBoard). They paid to move us across the country to Charlottesville, VA, and I started working there in August. The company makes storage racks for outdoor sports and tools, and they were growing because when Covid hit, everyone was doing more outdoor activities and reorganizing their garage and storage spaces as they spent more time at home. I started working on new product designs under the mentorship of the director of products and learned a lot from him in the first few months about design, supply chain, and managing factories for prototype and production. He left soon after I started, and while I continued to collaborate on designs and requirements with other team members, I was left to manage the end-to-end development process for new products with only a few months of experience. Fortunately we had great factories that helped with the transition, but the upside of working for a small startup is the huge range of tasks you get to take on. I loved the variety in my days and always enjoy learning new things. What would have been a team of a dozen people at a larger company was mostly my responsibility alone. I implemented a product design and development process for the company to follow for new product introduction, which helped smooth out some of our common roadblocks. The company and team went through a lot of changes in leadership, management, team size, roles, and organizational structure, along with all of the growing pains of a small company, over the 6 years I was there. It was a valuable experience to be one of the few people who helped carry the team through those changes and see every phase along the way. Ultimately, the company went through a prolonged downturn in sales it couldn't recover from. My role was focused on new products and growth, and as the company shifted from a growth to a survival mindset, I was laid off as part of larger cost-cutting measures. I received a generous letter of recommendation from the CEO noting that my performance was strong and that the layoff was solely due to the company's sales. As of writing this, that was a week ago. I'm excited to see what's next for me on this journey.`}
+              {`I finished graduate school in June of 2020, right as the world was reeling from the COVID-19 pandemic. It was an unsteady time, and I was fortunate to land my dream job as a product design engineer for StoreYour. They paid to move us across the country to Charlottesville, VA, and I started working there in August. The company makes storage racks for outdoor sports and tools, and they were growing because when Covid hit, everyone was doing more outdoor activities and reorganizing their garage and storage spaces as they spent more time at home. I started working on new product designs under the mentorship of the director of products and learned a lot from him in the first few months about design, supply chain, and managing factories for prototype and production. He left soon after I started, and while I continued to collaborate on designs and requirements with other team members, I was left to manage the end-to-end development process for new products with only a few months of experience. Fortunately we had great factories that helped with the transition, but the upside of working for a small startup is the huge range of tasks you get to take on. I loved the variety in my days and always enjoy learning new things. What would have been a team of a dozen people at a larger company was mostly my responsibility alone. I implemented a product design and development process for the company to follow for new product introduction, which helped smooth out some of our common roadblocks. The company and team went through a lot of changes in leadership, management, team size, roles, and organizational structure, along with all of the growing pains of a small company, over the 6 years I was there. It was a valuable experience to be one of the few people who helped carry the team through those changes and see every phase along the way. Ultimately, the company went through a prolonged downturn in sales it couldn't recover from. My role was focused on new products and growth, and as the company shifted from a growth to a survival mindset, I was laid off as part of larger cost-cutting measures. I received a generous letter of recommendation from the CEO noting that my performance was strong and that the layoff was solely due to the company's sales. As of writing this, that was a week ago. I'm excited to see what's next for me on this journey.`}
             </Text>
           </Column>
         ),
       },
     ],
   },
+  value: {
+    display: true,
+    prompt: "How I work",
+    items: [
+      {
+        title: "Turn a rough request into a plan",
+        content: (
+          <Text variant="body-default-m" onBackground="neutral-weak">
+            A lot of projects start with only a rough idea. I ask questions, sort out what’s needed,
+            what constraints matter, and where we have choices. Then I help turn it into
+            requirements, tasks, and a next step everyone understands.
+          </Text>
+        ),
+      },
+      {
+        title: "Keep the moving parts connected",
+        content: (
+          <Text variant="body-default-m" onBackground="neutral-weak">
+            I work across technical design, testing, suppliers, quality, and operations. I pay
+            attention to how decisions in one area affect the rest and help work move between
+            teams.
+          </Text>
+        ),
+      },
+      {
+        title: "Leave the team with useful information",
+        content: (
+          <Text variant="body-default-m" onBackground="neutral-weak">
+            I document requirements, decisions, and technical details, and build practical processes
+            so people can find what they need and carry knowledge forward.
+          </Text>
+        ),
+      },
+      {
+        title: "Communicate in a way that makes sense to each person",
+        content: (
+          <Text variant="body-default-m" onBackground="neutral-weak">
+            Engineers, factory partners, tradespeople, administrators, customers, and leadership
+            need different things from a conversation. I adjust how I explain technical issues so
+            people stay aligned and important details are clear.
+          </Text>
+        ),
+      },
+      {
+        title: "See the work through",
+        content: (
+          <Text variant="body-default-m" onBackground="neutral-weak">
+            I stay involved as plans turn into real products and systems. I pay attention to
+            quality, delivery, serviceability, shipping, and whether customers can use what we’ve
+            made. What I learn helps shape the next round.
+          </Text>
+        ),
+      },
+    ],
+  },
   work: {
-    display: true, // set to false to hide this section
-    title: "Work Experience",
+    display: true,
+    title: "Experience",
     experiences: [
       {
-        company: "StoreYourBoard",
-        timeframe: "2020 - Present",
-        role: "Senior Product Design Engineer",
+        company: "StoreYour",
+        timeframe: "Aug 2020 - Sep 2026",
+        role: "Senior Product Design Engineer (2022-2026) · Product Design Engineer (2020-2022)",
         achievements: [
           <>
-            Lead end-to-end product development for hardgoods and mixed-material consumer products
-            from concept through production launch.
+            Led design and development for consumer products generating an average of $14M+ in
+            annual revenue, from opportunity assessment and customer requirements through launch
+            and lifecycle support.
           </>,
           <>
-            Independently designed and launched 35+ consumer products resulting in a portfolio of
-            150+ production SKUs across multiple categories.
+            Independently launched 60+ consumer products and 200+ production SKUs while managing up
+            to approximately 15 concurrent initiatives with typical development cycles of 9 months
+            to 2 years.
           </>,
           <>
-            Collaborated cross-functionally on the development of 25+ additional products
-            representing 100+ supplemental SKUs across diverse consumer product lines.
+            Balanced customer needs, feasibility, product requirements, concept development,
+            mechanical design, FEA-informed validation, DfM/DfA, prototype evaluation, and
+            production readiness.
           </>,
           <>
-            Applied mechanical engineering principles, analytical calculations, and Finite Element
-            Analysis (FEA) to validate product functionality, structural performance, and
-            reliability.
+            Managed international suppliers across RFQs, cost optimization, sourcing, tooling,
+            prototypes, production, quality control, supply-chain planning, and launch; typically
+            managed 3-4 factory relationships and new-product launch budgets around $250K.
           </>,
           <>
-            Drove Design for Manufacturing (DfM) and Design for Assembly (DfA) initiatives to
-            optimize production efficiency, quality, and cost targets, while balancing form and
-            function for manufacturability, assembly, and eCommerce shipping.
+            Built and maintained product-development systems across Centric PLM, Autodesk Fusion
+            Manage, BOMs, specifications, QC requirements, product data, customer-service
+            enablement, return tracking, and continuous improvement.
           </>,
           <>
-            Managed the product design, development, and production process with international
-            manufacturers and suppliers, including quoting, prototyping, tooling, production,
-            quality control, and supply chain logistics.
-          </>,
-          <>
-            Implemented and maintained a PLM system, and maintained a database of product
-            information for effective communication across cross-functional teams.
-          </>,
-          <>Led the product team across all hardgoods and mixed-material product lines.</>,
-          <>
-            Recruited, trained, and mentored high-level team members as the design function grew.
+            Designed for e-commerce realities including packaging, shipping cost, palletization,
+            warehouse storage, container planning, instructions, and marketplace listings.
           </>,
         ],
       },
       {
-        company: "Hayes+Associates, Inc.",
-        timeframe: "2017 - 2020",
-        role: "Mechanical Engineering Consultant",
+        company: "Hayes + Associates, Inc.",
+        timeframe: "Sep 2017 - Aug 2020",
+        role: "Mechanical Engineering Consultant · Part-time while completing graduate study",
         achievements: [
           <>
-            Led the design and fabrication of custom products, fixtures, and experimental test
-            systems for engineering analysis and forensic investigations.
+            Designed and fabricated custom fixtures, products, and experimental test systems for
+            mechanical analysis and forensic investigations.
           </>,
           <>
-            Applied mechanical engineering fundamentals to analyze dynamics, material behavior, and
-            failure mechanisms in real-world accident scenarios.
-          </>,
-          <>
-            Conducted laboratory and field testing to validate hypotheses and support engineering
-            conclusions.
-          </>,
-          <>
-            Modeled and evaluated stresses, loads, and mechanical performance of materials and
-            structures during impact events.
+            Planned and executed laboratory and field tests, applying dynamics, materials,
+            biomechanics, and failure-mechanism analysis to real-world accident scenarios.
           </>,
         ],
       },
       {
         company: "Weyerhaeuser",
-        timeframe: "2017",
+        timeframe: "Jun 2017 - Sep 2017",
         role: "Mechanical Engineering Intern",
         achievements: [
           <>
-            Managed capital improvement projects that generated more than $50,000 in annual
-            operational value.
+            Managed capital-improvement projects delivering $50K+ in annual operational value and
+            coordinated electricians and millwrights supporting manufacturing improvements.
           </>,
           <>
-            Coordinated cross-functional teams of electricians, millwrights, and production
-            personnel to support manufacturing process improvements.
+            Modeled industrial automation systems, documented process and reliability flows, and
+            developed a visitor-safety orientation process with a supporting database.
           </>,
-          <>
-            Designed and implemented microprocessor-based safety devices to improve fire watch
-            monitoring and operational safety.
-          </>,
-          <>
-            Created 3D models and simulations of industrial automation systems to evaluate process
-            improvements and equipment integration.
-          </>,
-          <>Designed manufacturing and reliability visual diagrams to document process flow.</>,
-          <>Developed a visitor safety orientation process and supporting database.</>,
         ],
       },
       {
         company: "Oregon State University",
-        timeframe: "2020",
+        timeframe: "Jan 2020 - Jun 2020",
         role: "Graduate Teaching Assistant",
         achievements: [
           <>
-            <strong>Mechanical Component Design</strong>
-            <br />
-            <>
-              - Led undergraduate and graduate laboratory sections focused on machine component
-              analysis, failure modes, and design methodology.
-            </>
-            <br />- Supported student success through office hours, laboratory guidance, and
-            evaluation of assignments and reports.
-          </>,
-          <>
-            <strong>Design of Mechanisms</strong>
-            <br />- Guided students in coursework focused on kinematic analysis and multi-link
-            mechanical systems.
-            <br />- Facilitated hands-on instruction and technical problem solving in laboratory
-            environments.
+            Led lab instruction and technical problem-solving support in Mechanical Component
+            Design and Design of Mechanisms for undergraduate and graduate students.
           </>,
         ],
       },
       {
         company: "Oregon State University",
-        timeframe: "2019 - 2020",
+        timeframe: "Mar 2019 - Jun 2020",
         role: "Graduate Research Assistant",
         achievements: [
           <>
-            <strong>Design Engineering Lab</strong>
-            <br />- Developed data mining and machine learning workflows in Python to support design
-            automation research.
-            <br />- Investigated advanced product development methodologies and computational design
-            approaches.
+            Developed Python data-mining and machine-learning workflows for design-automation
+            research and investigated computational product-development methods.
           </>,
           <>
-            <strong>Prototype Development Lab</strong>
-            <br />- Designed, fabricated, and validated functional product prototypes through
-            iterative testing.
-            <br />- Utilized CAD/CAM tools to support end-to-end product design and manufacturing
-            processes.
+            Designed, fabricated, and validated functional prototypes through iterative
+            CAD/CAM-based testing.
           </>,
         ],
       },
       {
         company: "Oregon State University",
-        timeframe: "2016 - 2019",
+        timeframe: "Jan 2016 - Mar 2019",
         role: "Undergraduate Research Assistant",
         achievements: [
           <>
-            <strong>Design Engineering Lab</strong>
-            <br />- Developed data-driven methods for sustainable product design and optimization.
-            <br />- Created computational tools in Julia to synthesize and optimize material
-            microstructures.
-          </>,
-          <>
-            <strong>Robot Decision Making Lab</strong>
-            <br />- Designed, implemented, and tested soft hydraulic actuators and liquid metal
-            sensors for underwater ROV applications.
-          </>,
-          <>
-            <strong>Dynamic Robotics Lab</strong>
-            <br />- Designed and evaluated bipedal robot foot systems to improve locomotion
-            performance.
-            <br />- Developed hardware and software testing platforms for bipedal and quadrupedal
-            robotics research.
-          </>,
-          <>
-            <strong>Human Factors Engineering Lab</strong>
-            <br />- Developed hardware and software systems to emulate U.S. Army targeting devices
-            for human factors studies.
-            <br />- Conducted usability testing to evaluate operator accuracy and response time
-            across multiple GUI configurations using embedded microcontroller systems.
+            Conducted multidisciplinary research in computational design, sustainable materials,
+            robotics, human factors, and hardware/software test systems; developed tools in Julia
+            and Python.
           </>,
         ],
       },
-
       {
         company: "Oregon State University",
-        timeframe: "2015 - 2017",
-        role: "Multimedia Engineer",
+        timeframe: "Jun 2015 - Sep 2017",
+        role: "Multimedia Engineer · Part-time while completing undergraduate study",
         achievements: [
           <>
-            Managed technical systems, multimedia infrastructure, and equipment operations across
-            university facilities.
-          </>,
-          <>
-            Maintained compatibility between legacy and next-generation technologies while
-            troubleshooting hardware and software issues.
-          </>,
-          <>
-            Trained users and administrators on system operation, maintenance, and technical best
-            practices.
+            Managed multimedia systems, equipment, and facilities; maintained compatibility across
+            legacy and next-generation technologies and trained users and administrators.
           </>,
         ],
       },
       {
-        company: "OHSU | Oregon Health & Science University",
-        timeframe: "2014 - 2015",
-        role: "Multimedia Engineer",
+        company: "Oregon Health & Science University",
+        timeframe: "Apr 2014 - Jun 2015",
+        role: "Multimedia Engineer · Technical Systems Project Delivery",
         achievements: [
           <>
-            Designed, installed, and validated integrated multimedia and technical systems in
-            educational and healthcare environments.
+            Designed, installed, validated, maintained, and improved audiovisual systems supporting
+            offices, classrooms, conference rooms, and auditoriums.
           </>,
           <>
-            Optimized system performance through troubleshooting, process improvements, and user
-            training.
-          </>,
-          <>
-            Managed hardware and software compatibility across evolving technology platforms and
-            legacy systems.
+            Trained users and managed technical compatibility across legacy and next-generation
+            systems in a medical-education and hospital environment.
           </>,
         ],
       },
       {
         company: "California Institute of Technology",
-        timeframe: "2012 - 2014",
-        role: "Multimedia Engineer",
+        timeframe: "Feb 2012 - Feb 2014",
+        role: "Multimedia Engineer · Technical Systems Project Delivery",
         achievements: [
           <>
-            Designed and deployed multimedia systems tailored to customer and institutional
-            requirements.
+            Managed audiovisual system projects from proposals, requirements, quotes, and budgets
+            through design, installation, training, and ongoing support.
           </>,
           <>
-            Coordinated with contractors, vendors, and stakeholders to execute projects on schedule
-            and within budget.
+            Coordinated code-compliant delivery with facilities trades, contractors,
+            administrators, faculty, and executive stakeholders.
           </>,
+        ],
+      },
+      {
+        company: "In Bloom Recording",
+        timeframe: "Nov 2007 - Jan 2014",
+        role: "Audio Engineer",
+        achievements: [
           <>
-            Supported system integration, installation, and technical problem-solving across
-            multiple concurrent projects.
+            Delivered recording, editing, mixing, mastering, and film post-production services for
+            independent clients; built repeat business through reliable technical delivery and
+            client service.
           </>,
         ],
       },
       {
         company: "Studio Trilogy",
-        timeframe: "2008 - 2011",
+        timeframe: "Aug 2008 - Aug 2011",
         role: "Assistant Engineer",
         achievements: [
           <>
-            Supported recording, editing, and mixing sessions using professional analog and digital
-            audio systems.
+            Supported high-stakes recording sessions through technical setup, equipment readiness,
+            editing and mixing assistance, troubleshooting, and client-focused operational support.
           </>,
-          <>
-            Assisted engineers and artists in fast-paced studio environments requiring precision,
-            technical reliability, and attention to detail.
-          </>,
-          <>Maintained and configured studio equipment, signal chains, and recording workflows.</>,
         ],
       },
       {
         company: "Academy of Art University",
-        timeframe: "2008 - 2011",
-        role: "Lead Audio Engineer",
+        timeframe: "Feb 2008 - Aug 2011",
+        role: "Lead Audio Engineer · Technical Operations & User Enablement",
         achievements: [
           <>
-            Managed operation, maintenance, and troubleshooting of audio/video production labs,
-            classrooms, and associated technical infrastructure.
+            Led technical operations for audio and video editing labs and classrooms, including
+            equipment setup, maintenance, repair, administration, and user support for faculty and
+            students.
           </>,
+        ],
+      },
+      {
+        company: "Petco",
+        timeframe: "Sep 2006 - Feb 2008",
+        role: "Team Leader",
+        achievements: [
           <>
-            Supported students and faculty through technical training, equipment setup, and workflow
-            guidance.
-          </>,
-          <>
-            Maintained reliable performance of hardware and software systems across high-use
-            educational environments.
+            Advanced from associate to team leader, managing shift operations, inventory, customer
+            experience, and a small retail team.
           </>,
         ],
       },
@@ -606,60 +612,46 @@ const about: About = {
     ],
   },
   technical: {
-    display: false, // set to false to hide this section
-    title: "Technical skills",
+    display: true,
+    title: "Capabilities & tools",
     skills: [
       {
-        title: "Figma",
-        description: <>Able to prototype in Figma with Once UI with unnatural speed.</>,
-        tags: [
-          {
-            name: "Figma",
-            icon: "figma",
-          },
-        ],
-        // optional: leave the array empty if you don't want to display images
-        images: [
-          {
-            src: "/images/projects/project-01/cover-02.jpg",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
-          {
-            src: "/images/projects/project-01/cover-03.jpg",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
-        ],
+        title: "Product and program delivery",
+        description: (
+          <>
+            Product development, technical program management, new product introduction, product
+            requirements, engineering project management, lifecycle planning, and cross-functional
+            delivery.
+          </>
+        ),
       },
       {
-        title: "Next.js",
-        description: <>Building next gen apps with Next.js + Once UI + Supabase.</>,
-        tags: [
-          {
-            name: "JavaScript",
-            icon: "javascript",
-          },
-          {
-            name: "Next.js",
-            icon: "nextjs",
-          },
-          {
-            name: "Supabase",
-            icon: "supabase",
-          },
-        ],
-        // optional: leave the array empty if you don't want to display images
-        images: [
-          {
-            src: "/images/projects/project-01/cover-04.jpg",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
-        ],
+        title: "Mechanical design and validation",
+        description: (
+          <>
+            Mechanical design, DfM/DfA, FEA-informed analysis, CAD/CAM, prototyping, fixture design,
+            mechanical testing, quality planning, and continuous improvement.
+          </>
+        ),
+      },
+      {
+        title: "Suppliers, manufacturing, and operations",
+        description: (
+          <>
+            Supplier development, RFQs, sourcing, tooling, cost optimization, production readiness,
+            quality control, logistics, packaging, e-commerce operations, and product lifecycle
+            support.
+          </>
+        ),
+      },
+      {
+        title: "Systems and software",
+        description: (
+          <>
+            Autodesk Fusion, SolidWorks, Centric PLM, Autodesk Fusion Manage, Admet and Instron
+            mechanical testing systems, Odoo, Shopify, Adobe Illustrator, Python, and Julia.
+          </>
+        ),
       },
     ],
   },
@@ -677,8 +669,8 @@ const blog: Blog = {
 const work: Work = {
   path: "/work",
   label: "Work",
-  title: `Portfolio`,
-  description: `Design and dev projects by ${person.name}`,
+  title: `Product Design Portfolio`,
+  description: `Selected consumer product design and development work by ${person.name}`,
   // Create new project pages by adding a new .mdx file to app/work/projects
   // All projects will be listed on the /work route
 };
