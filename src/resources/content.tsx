@@ -669,7 +669,7 @@ const blog: Blog = {
 const work: Work = {
   path: "/work",
   label: "Work",
-  title: `Product Design Portfolio`,
+  title: `Product Portfolio`,
   description: `Selected consumer product design and development work by ${person.name}`,
   // Create new project pages by adding a new .mdx file to app/work/projects
   // All projects will be listed on the /work route
