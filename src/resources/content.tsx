@@ -126,7 +126,7 @@ const about: About = {
         </Text>
         <Text variant="body-default-l">
           At StoreYour, I led development for consumer products generating an average of $14M+ in
-          annual revenue, independently launching 60+ products and 200+ SKUs from customer needs
+          annual revenue, launching 60+ products and 200+ SKUs from customer needs
           and feasibility through design, validation, suppliers, production, quality, logistics,
           e-commerce, and lifecycle improvement.
         </Text>
@@ -285,7 +285,7 @@ const about: About = {
             and lifecycle support.
           </>,
           <>
-            Independently launched 60+ consumer products and 200+ production SKUs while managing up
+            Launched 60+ consumer products and 200+ production SKUs while managing up
             to approximately 15 concurrent initiatives with typical development cycles of 9 months
             to 2 years.
           </>,
