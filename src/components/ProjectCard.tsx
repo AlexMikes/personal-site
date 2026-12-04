@@ -6,6 +6,7 @@ import {
   Column,
   Flex,
   Heading,
+  Media,
   SmartLink,
   Text,
 } from "@once-ui-system/core";
@@ -15,7 +16,9 @@ interface ProjectCardProps {
   priority?: boolean;
   images: string[];
   title: string;
-  content: string;
+  headingAs?: "h2" | "h3";
+  compact?: boolean;
+  coverAspectRatio?: string;
   description: string;
   avatars: { src: string }[];
   link: string;
@@ -23,13 +26,41 @@ interface ProjectCardProps {
 
 export const ProjectCard: React.FC<ProjectCardProps> = ({
   href,
+  priority,
   images = [],
   title,
-  content,
+  headingAs = "h2",
+  compact = false,
+  coverAspectRatio,
   description,
   avatars,
   link,
 }) => {
+  if (compact) {
+    const cover = images[0];
+
+    return (
+      <SmartLink href={href} fillWidth unstyled style={{ display: "block" }}>
+        <Column fillWidth gap="12" paddingBottom="16">
+          {cover && (
+            <Media
+              src={cover}
+              aspectRatio={coverAspectRatio}
+              alt=""
+              sizes="(max-width: 768px) 100vw, 320px"
+              priority={priority}
+              radius="l"
+              border="neutral-alpha-weak"
+            />
+          )}
+          <Heading as={headingAs} wrap="balance" variant="heading-strong-xl" marginX="s">
+            {title}
+          </Heading>
+        </Column>
+      </SmartLink>
+    );
+  }
+
   return (
     <Column fillWidth gap="m">
       <Carousel
@@ -50,7 +81,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({
         {title && (
           <Flex flex={5}>
             <SmartLink href={href} suffixIcon="chevronRight" style={{ width: "100%" }}>
-              <Heading as="h2" wrap="balance" variant="heading-strong-xl">
+              <Heading as={headingAs} wrap="balance" variant="heading-strong-xl">
                 {title}
               </Heading>
             </SmartLink>
